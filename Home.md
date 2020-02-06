@@ -7,3 +7,5 @@ cd dirname - change directory to dirname
 mkdir dirname - create a directory called dirname
 
 pwd - print current directory
+
+git clone git clone git@github.com:jmorgancusick/micheals-project.git - clone the micheals-project repository
